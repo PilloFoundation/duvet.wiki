@@ -52,17 +52,15 @@ project-examples/
 
 The GitHub Action is designed to ensure that all examples in the `project-examples` repository are compatible with the latest major version of our software. Here's what the action does:
 
-1. **Triggered Events**: The action is triggered on every push to the `main` branch and on pull requests to the `main` branch. This ensures that any new changes are immediately tested for compatibility.
+1. **Checkout Examples**: The action checks out the `duvet-examples` repository
 
-2. **Matrix Strategy**: The action uses a matrix strategy to run tests for each major version of the software. This allows parallel testing across different versions, ensuring comprehensive coverage.
-
-3. **Checkout Repository**: The action checks out the `project-examples` repository to access the example files.
+2. **Identify Version**: The action establishes what major version is receiving a bug fix or new feature update. It will then checkout the corresponding folder for examples.
 
 4. **Set Up Node.js**: The action sets up the Node.js environment required for running the examples.
 
-5. **Install Project Dependencies**: For each major version specified in the matrix, the action installs the corresponding version of the project package.
+5. **Install Project Dependencies**: In the correct examples repository, we install the version of `duvetjs` from the pull request.
 
-6. **Run Examples**: The action navigates to each example directory for the current major version and runs the example code. This is done to ensure that each example works correctly with the installed version of the project.
+6. **Run Examples**: For each example in the version directory, we build and run the examples.
 
 By performing these steps, the action helps maintain backward compatibility, ensuring that changes to the project do not break existing examples. This automated testing process provides immediate feedback on the impact of code changes, helping to catch and address issues early.
 
