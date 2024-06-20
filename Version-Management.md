@@ -39,10 +39,10 @@ The examples are organized into directories named after each major version:
 project-examples/
 ├── v1/
 │ ├── example1
-│ ├── example2
+│ └── example2
 ├── v2/
 │ ├── example1
-│ ├── example2
+│ └── example2
 └── v3/
   ├── example1
   └── example2
