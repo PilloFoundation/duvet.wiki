@@ -40,16 +40,16 @@ project-examples/
 ├── v1/
 │ ├── example1
 │ │ └── index.js
-│ └── example2
+│ ├── example2
 │ └── index.js
 ├── v2/
 │ ├── example1
 │ │ └── index.js
-│ └── example2
+│ ├── example2
 │ └── index.js
-└── v3/
+├── v3/
 ├── example1
 │ └── index.js
-└── example2
+├── example2
 └── index.js
 ```
