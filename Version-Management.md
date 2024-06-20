@@ -43,7 +43,7 @@ project-examples/
 ├── v2/
 │ ├── example1
 │ ├── example2
-├── v3/
-├── example1
-└── example2
+└── v3/
+  ├── example1
+  └── example2
 ```
