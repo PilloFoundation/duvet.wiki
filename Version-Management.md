@@ -1,5 +1,3 @@
-# Version Management
-
 ## Semantic Versioning (sem-ver)
 
 We adhere to Semantic Versioning (sem-ver) to manage our project's versions. Semantic Versioning uses a three-part version number: `MAJOR.MINOR.PATCH`.
