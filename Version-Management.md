@@ -35,3 +35,21 @@ We maintain a separate repository for examples, organized by major version of th
 
 The examples are organized into directories named after each major version:
 
+```
+project-examples/
+├── v1/
+│ ├── example1
+│ │ └── index.js
+│ └── example2
+│ └── index.js
+├── v2/
+│ ├── example1
+│ │ └── index.js
+│ └── example2
+│ └── index.js
+└── v3/
+├── example1
+│ └── index.js
+└── example2
+└── index.js
+```
