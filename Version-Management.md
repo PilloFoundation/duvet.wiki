@@ -27,13 +27,13 @@ We adhere to Semantic Versioning (sem-ver) to manage our project's versions. Sem
 
 4. **Semantic Versioning Tools**: Use tools that help manage and enforce semantic versioning practices, such as `semantic-release` for automated version management based on commit messages.
 
-## Examples Management
+## Versioning Examples
 
-We maintain a separate repository for examples, organized by major version of the software. This repository is used to ensure backward compatibility and provide clear guidance on using different versions of our project.
+We also maintain a separate repository for examples, organised by major version of the software. This repository is used to ensure backward compatibility and provide clear guidance on using different versions of our project. By maintaining examples for each major version, we can ensure that new changes in the project do not break functionality in older versions. This helps in identifying breaking changes early and maintaining a stable API.
 
 ### Repository Structure
 
-The examples are organized into directories named after each major version:
+The examples are organised into directories named after each major version:
 
 ```
 project-examples/
@@ -47,3 +47,22 @@ project-examples/
   ├── example1
   └── example2
 ```
+
+### GitHub Actions for Backward Compatibility Testing
+
+The GitHub Action is designed to ensure that all examples in the `project-examples` repository are compatible with the latest major version of our software. Here's what the action does:
+
+1. **Triggered Events**: The action is triggered on every push to the `main` branch and on pull requests to the `main` branch. This ensures that any new changes are immediately tested for compatibility.
+
+2. **Matrix Strategy**: The action uses a matrix strategy to run tests for each major version of the software. This allows parallel testing across different versions, ensuring comprehensive coverage.
+
+3. **Checkout Repository**: The action checks out the `project-examples` repository to access the example files.
+
+4. **Set Up Node.js**: The action sets up the Node.js environment required for running the examples.
+
+5. **Install Project Dependencies**: For each major version specified in the matrix, the action installs the corresponding version of the project package.
+
+6. **Run Examples**: The action navigates to each example directory for the current major version and runs the example code. This is done to ensure that each example works correctly with the installed version of the project.
+
+By performing these steps, the action helps maintain backward compatibility, ensuring that changes to the project do not break existing examples. This automated testing process provides immediate feedback on the impact of code changes, helping to catch and address issues early.
+
